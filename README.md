@@ -85,6 +85,17 @@ data/
 
 El archivo `data.yaml` debe especificar las rutas relativas a train, valid y test, asi como las clases del dataset.
 
+## Entrenamiento del modelo
+Para el funcionamiento de la API, debe existir el archivo `weights/best_model`. Por tanto, primero se debe entrenar el modelo de detección, utilizando el comando
+```
+python -m src.train.train_yolo --action train 
+```
+Para validación, se puede utilizar
+```
+python -m src.train.train_yolo --action validate 
+```
+
+
 ## Uso
 
 ### Iniciar API
